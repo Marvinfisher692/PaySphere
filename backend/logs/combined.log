@@ -1,0 +1,1163 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mServer running on localhost:3001\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mDatabase query error\u001b[39m","params":0,"query":"SELECT NOW()","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mDatabase connection failed\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"Reached the max retries per request limit (which is 3). Refer to \"maxRetriesPerRequest\" option for details.","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection test failed\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mSome services failed to connect\u001b[39m","timestamp":"2026-03-17 16:16:53:1653"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:54:1654"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:55:1655"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:56:1656"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:56:1656"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:56:1656"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:57:1657"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:57:1657"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:57:1657"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:57:1657"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:57:1657"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:57:1657"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:58:1658"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:58:1658"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:58:1658"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:59:1659"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:59:1659"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:59:1659"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:16:59:1659"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:16:59:1659"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:16:59:1659"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:00:170"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:00:170"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:00:170"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:01:171"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:01:171"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:01:171"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:02:172"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:02:172"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:02:172"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:03:173"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:03:173"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:03:173"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:04:174"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:04:174"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:04:174"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:05:175"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:05:175"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:05:175"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:06:176"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:06:176"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:06:176"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:07:177"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:07:177"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:07:177"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:08:178"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:08:178"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:08:178"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:10:1710"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:10:1710"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:10:1710"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:11:1711"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:11:1711"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:11:1711"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:12:1712"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:12:1712"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:12:1712"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:14:1714"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:14:1714"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:14:1714"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:15:1715"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:15:1715"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:15:1715"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:17:1717"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:17:1717"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:17:1717"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:18:1718"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:18:1718"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:18:1718"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:20:1720"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:20:1720"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:20:1720"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:22:1722"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:22:1722"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:22:1722"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:23:1723"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:24:1724"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:24:1724"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:25:1725"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:25:1725"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:25:1725"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:27:1727"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:27:1727"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:27:1727"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:29:1729"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:29:1729"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:29:1729"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:31:1731"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:31:1731"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:31:1731"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:33:1733"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:33:1733"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:33:1733"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:35:1735"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:35:1735"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:35:1735"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:37:1737"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:37:1737"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:37:1737"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:39:1739"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:39:1739"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:39:1739"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:41:1741"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:41:1741"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:41:1741"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:43:1743"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:43:1743"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:43:1743"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:45:1745"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:45:1745"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:45:1745"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:47:1747"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:47:1747"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:47:1747"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:49:1749"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:49:1749"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:49:1749"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:51:1751"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:51:1751"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:51:1751"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:53:1753"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:53:1753"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:53:1753"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:55:1755"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:55:1755"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:55:1755"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:57:1757"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:57:1757"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:57:1757"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:17:59:1759"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:17:59:1759"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:17:59:1759"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:01:181"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:01:181"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:01:181"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:03:183"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:03:183"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:03:183"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:05:185"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:05:185"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:05:185"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:07:187"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:07:187"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:07:187"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:09:189"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:09:189"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:09:189"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:11:1811"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:11:1811"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:11:1811"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:13:1813"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:13:1813"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:13:1813"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:15:1815"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:15:1815"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:15:1815"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:17:1817"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:17:1817"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:17:1817"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:19:1819"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:19:1819"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:19:1819"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:21:1821"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:21:1821"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:21:1821"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:23:1823"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:23:1823"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:23:1823"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:25:1825"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:25:1825"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:25:1825"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:27:1827"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:27:1827"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:27:1827"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:29:1829"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:29:1829"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:29:1829"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:31:1831"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:31:1831"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:31:1831"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:33:1833"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:33:1833"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:33:1833"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:35:1835"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:35:1835"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:35:1835"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:37:1837"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:37:1837"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:37:1837"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:39:1839"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:39:1839"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:39:1839"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:41:1841"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:41:1841"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:41:1841"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:43:1843"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:43:1843"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:43:1843"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:45:1845"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:45:1845"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:45:1845"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:47:1847"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:47:1847"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:47:1847"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:49:1849"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:49:1849"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:49:1849"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:51:1851"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:51:1851"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:51:1851"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:53:1853"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:53:1853"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:53:1853"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:55:1855"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:55:1855"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:55:1855"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:57:1857"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:57:1857"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:57:1857"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:18:59:1859"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:18:59:1859"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:18:59:1859"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:01:191"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:01:191"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:01:191"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:03:193"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:03:193"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:03:193"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:05:195"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:05:195"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:05:195"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:07:197"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:07:197"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:07:197"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:09:199"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:09:199"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:09:199"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:11:1911"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:11:1911"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:11:1911"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:13:1913"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:13:1913"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:13:1913"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:15:1915"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:15:1915"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:15:1915"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:17:1917"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:17:1917"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:17:1917"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:19:1919"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:19:1919"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:19:1919"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:21:1921"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:21:1921"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:21:1921"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:23:1923"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:23:1923"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:23:1923"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:25:1925"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:25:1925"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:25:1925"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:27:1927"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:27:1927"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:27:1927"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:29:1929"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:29:1929"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:29:1929"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:31:1931"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:31:1931"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:31:1931"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:33:1933"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:33:1933"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:33:1933"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:35:1935"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:35:1935"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:35:1935"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:38:1938"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:38:1938"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:38:1938"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:40:1940"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:40:1940"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:40:1940"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:42:1942"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:42:1942"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:42:1942"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:44:1944"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:44:1944"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:44:1944"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:46:1946"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:46:1946"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:46:1946"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:48:1948"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:48:1948"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:48:1948"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:50:1950"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:50:1950"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:50:1950"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:52:1952"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:52:1952"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:52:1952"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:54:1954"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:54:1954"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:54:1954"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:56:1956"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:56:1956"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:56:1956"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:19:58:1958"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:19:58:1958"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:19:58:1958"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:00:200"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:00:200"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:00:200"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:02:202"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:02:202"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:02:202"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:04:204"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:04:204"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:04:204"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:06:206"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:06:206"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:06:206"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:08:208"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:08:208"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:08:208"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:10:2010"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:10:2010"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:10:2010"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:12:2012"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:12:2012"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:12:2012"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:14:2014"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:14:2014"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:14:2014"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:16:2016"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:16:2016"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:16:2016"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:18:2018"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:18:2018"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:18:2018"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:20:2020"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:20:2020"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:20:2020"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:22:2022"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:22:2022"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:22:2022"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:24:2024"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:24:2024"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:24:2024"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:26:2026"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:26:2026"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:26:2026"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:28:2028"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:28:2028"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:28:2028"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:30:2030"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:30:2030"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:30:2030"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:32:2032"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:32:2032"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:32:2032"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:34:2034"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:34:2034"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:34:2034"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:36:2036"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:36:2036"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:36:2036"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:38:2038"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:38:2038"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:38:2038"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:40:2040"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:40:2040"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:40:2040"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:42:2042"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:42:2042"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:42:2042"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:44:2044"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:44:2044"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:44:2044"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:46:2046"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:46:2046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:46:2046"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:48:2048"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:48:2048"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:48:2048"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:50:2050"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:50:2050"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:50:2050"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:52:2052"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:52:2052"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:52:2052"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:54:2054"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:54:2054"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:54:2054"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:56:2056"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:56:2056"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:56:2056"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:20:58:2058"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:20:58:2058"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:20:58:2058"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:00:210"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:00:210"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:00:210"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:02:212"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:02:212"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:02:212"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:04:214"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:04:214"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:04:214"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:06:216"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:06:216"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:06:216"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:08:218"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:08:218"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:08:218"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:10:2110"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:10:2110"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:10:2110"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:12:2112"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:12:2112"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:12:2112"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:14:2114"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:14:2114"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:14:2114"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:16:2116"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:16:2116"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:16:2116"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:18:2118"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:18:2118"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:18:2118"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:20:2120"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:20:2120"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:20:2120"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:22:2122"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:22:2122"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:22:2122"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:24:2124"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:24:2124"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:24:2124"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:26:2126"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:26:2126"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:26:2126"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:28:2128"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:28:2128"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:28:2128"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:30:2130"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:30:2130"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:30:2130"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:32:2132"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:32:2132"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:32:2132"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:34:2134"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:34:2134"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:34:2134"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:36:2136"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:36:2136"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:36:2136"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:38:2138"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:38:2138"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:38:2138"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:40:2140"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:40:2140"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:40:2140"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:42:2142"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:42:2142"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:42:2142"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:44:2144"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:44:2144"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:44:2144"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:46:2146"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:46:2146"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:46:2146"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:48:2148"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:48:2148"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:48:2148"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:50:2150"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:50:2150"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:50:2150"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:52:2152"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:52:2152"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:52:2152"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:54:2154"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:54:2154"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:54:2154"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:56:2156"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:56:2156"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:56:2156"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:21:58:2158"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:21:58:2158"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:21:58:2158"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:00:220"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:00:220"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:00:220"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:02:222"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:02:222"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:02:222"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:04:224"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:04:224"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:04:224"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:06:226"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:06:226"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:06:226"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:08:228"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:08:228"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:08:228"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:10:2210"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:10:2210"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:10:2210"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:12:2212"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:12:2212"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:12:2212"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:14:2214"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:14:2214"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:14:2214"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:16:2216"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:16:2216"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:16:2216"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:18:2218"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:18:2218"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:18:2218"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:20:2220"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:20:2220"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:21:2221"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:23:2223"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:23:2223"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:23:2223"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:25:2225"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:25:2225"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:25:2225"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:27:2227"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:27:2227"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:27:2227"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:29:2229"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:29:2229"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:29:2229"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:31:2231"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:31:2231"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:31:2231"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:33:2233"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:33:2233"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:33:2233"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:35:2235"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:35:2235"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:35:2235"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:37:2237"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:37:2237"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:37:2237"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:39:2239"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:39:2239"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:39:2239"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:41:2241"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:41:2241"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:41:2241"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:43:2243"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:43:2243"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:43:2243"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:45:2245"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:45:2245"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:45:2245"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:47:2247"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:47:2247"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:47:2247"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:49:2249"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:49:2249"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:49:2249"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:51:2251"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:51:2251"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:51:2251"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:53:2253"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:53:2253"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:53:2253"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:55:2255"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:55:2255"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:55:2255"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:57:2257"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:57:2257"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:57:2257"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:22:59:2259"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:22:59:2259"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:22:59:2259"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:01:231"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:01:231"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:01:231"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:03:233"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:03:233"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:03:233"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:05:235"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:05:235"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:05:235"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:07:237"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:07:237"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:07:237"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:09:239"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:09:239"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:09:239"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:11:2311"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:11:2311"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:11:2311"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:13:2313"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:13:2313"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:13:2313"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:15:2315"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:15:2315"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:15:2315"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:17:2317"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:17:2317"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:17:2317"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:19:2319"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:19:2319"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:19:2319"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:21:2321"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:21:2321"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:21:2321"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:23:2323"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:23:2323"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:23:2323"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:25:2325"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:25:2325"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:25:2325"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:27:2327"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:27:2327"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:27:2327"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:29:2329"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:29:2329"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:29:2329"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:31:2331"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:31:2331"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:31:2331"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:33:2333"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:33:2333"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:33:2333"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:35:2335"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:35:2335"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:35:2335"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:37:2337"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:37:2337"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:37:2337"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:39:2339"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:39:2339"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:39:2339"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:41:2341"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:41:2341"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:41:2341"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:43:2343"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:43:2343"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:43:2343"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:45:2345"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:45:2345"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:45:2345"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:47:2347"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:47:2347"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:47:2347"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:49:2349"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:49:2349"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:49:2349"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:51:2351"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:51:2351"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:51:2351"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:53:2353"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:53:2353"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:53:2353"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:55:2355"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:55:2355"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:55:2355"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:57:2357"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:57:2357"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:57:2357"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:23:59:2359"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:23:59:2359"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:23:59:2359"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:01:241"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:01:241"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:01:241"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:03:243"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:03:243"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:03:243"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:05:245"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:05:245"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:05:245"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:07:247"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:07:247"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:07:247"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:09:249"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:09:249"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:09:249"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:11:2411"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:11:2411"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:11:2411"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:13:2413"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:13:2413"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:13:2413"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:15:2415"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:15:2415"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:15:2415"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:17:2417"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:17:2417"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:17:2417"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:19:2419"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:19:2419"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:19:2419"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:21:2421"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:21:2421"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:21:2421"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:23:2423"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:23:2423"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:23:2423"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:25:2425"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:25:2425"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:25:2425"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:27:2427"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:27:2427"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:27:2427"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:29:2429"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:29:2429"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:29:2429"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:31:2431"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:31:2431"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:31:2431"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:33:2433"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:33:2433"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:33:2433"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:35:2435"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:35:2435"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:35:2435"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:37:2437"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:37:2437"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:37:2437"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:39:2439"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:39:2439"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:39:2439"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:41:2441"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:41:2441"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:41:2441"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:43:2443"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:43:2443"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:43:2443"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:45:2445"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:45:2445"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:45:2445"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:47:2447"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:47:2447"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:47:2447"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:49:2449"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:49:2449"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:49:2449"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:51:2451"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:51:2451"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:51:2451"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:53:2453"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:53:2453"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:53:2453"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:55:2455"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:55:2455"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:55:2455"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:57:2457"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:57:2457"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:57:2457"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:24:59:2459"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:24:59:2459"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:24:59:2459"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:01:251"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:01:251"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:01:251"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:03:253"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:03:253"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:03:253"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:05:255"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:05:255"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:05:255"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:07:257"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:07:257"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:07:257"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:09:259"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:09:259"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:09:259"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:11:2511"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:11:2511"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:11:2511"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:13:2513"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:13:2513"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:13:2513"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:16:2516"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:16:2516"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:16:2516"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:18:2518"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:18:2518"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:18:2518"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:20:2520"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:20:2520"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:20:2520"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:22:2522"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:22:2522"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:22:2522"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:24:2524"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:24:2524"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:24:2524"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:26:2526"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:26:2526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:26:2526"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:28:2528"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:28:2528"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:28:2528"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:30:2530"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:30:2530"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:30:2530"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:32:2532"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:32:2532"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:32:2532"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:34:2534"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:34:2534"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:34:2534"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:36:2536"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:36:2536"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:36:2536"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:38:2538"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:38:2538"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:38:2538"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:40:2540"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:40:2540"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:40:2540"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:42:2542"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:42:2542"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:42:2542"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:44:2544"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:44:2544"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:44:2544"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:46:2546"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:46:2546"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:46:2546"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:48:2548"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:48:2548"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:48:2548"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:50:2550"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:50:2550"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:50:2550"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:52:2552"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:52:2552"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:52:2552"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:54:2554"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:54:2554"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:54:2554"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:56:2556"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:56:2556"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:56:2556"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:25:58:2558"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:25:58:2558"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:25:58:2558"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:00:260"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:00:260"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:00:260"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:02:262"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:02:262"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:02:262"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:04:264"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:04:264"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:04:264"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:06:266"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:06:266"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:06:266"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:08:268"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:08:268"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:08:268"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:10:2610"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:10:2610"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:10:2610"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:12:2612"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:12:2612"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:12:2612"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:14:2614"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:14:2614"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:14:2614"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:16:2616"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:16:2616"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:16:2616"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:18:2618"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:18:2618"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:18:2618"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:20:2620"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:20:2620"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:20:2620"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:22:2622"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:22:2622"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:22:2622"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:24:2624"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:24:2624"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:24:2624"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:26:2626"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:26:2626"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:26:2626"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:28:2628"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:28:2628"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:28:2628"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:30:2630"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:30:2630"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:30:2630"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:32:2632"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:32:2632"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:32:2632"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:34:2634"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:34:2634"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:34:2634"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:36:2636"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:36:2636"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:36:2636"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:38:2638"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:38:2638"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:38:2638"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:40:2640"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:40:2640"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:40:2640"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:42:2642"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:42:2642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:42:2642"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:44:2644"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:44:2644"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:44:2644"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:46:2646"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:46:2646"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:46:2646"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:48:2648"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:48:2648"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:48:2648"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:50:2650"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:50:2650"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:50:2650"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:52:2652"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:52:2652"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:52:2652"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:54:2654"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:54:2654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:54:2654"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:56:2656"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:56:2656"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:56:2656"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:26:58:2658"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:26:58:2658"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:26:58:2658"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:00:270"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:00:270"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:00:270"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:02:272"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:02:272"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:02:272"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:04:274"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:04:274"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:04:274"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:06:276"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:06:276"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:06:276"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:08:278"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:08:278"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:08:278"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:10:2710"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:10:2710"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:10:2710"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:12:2712"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:12:2712"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:12:2712"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:14:2714"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:14:2714"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:14:2714"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:16:2716"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:16:2716"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:16:2716"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:18:2718"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:18:2718"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:18:2718"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:20:2720"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:20:2720"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:20:2720"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:22:2722"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:22:2722"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:22:2722"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:24:2724"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:24:2724"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:24:2724"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:26:2726"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:26:2726"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:27:2727"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:29:2729"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:29:2729"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:29:2729"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:31:2731"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:31:2731"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:31:2731"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:33:2733"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:33:2733"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:33:2733"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:35:2735"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:35:2735"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:35:2735"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:37:2737"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:37:2737"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:37:2737"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:39:2739"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:39:2739"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:39:2739"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:41:2741"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:41:2741"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:41:2741"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:43:2743"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:43:2743"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:43:2743"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:45:2745"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:45:2745"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:45:2745"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:47:2747"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:47:2747"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:47:2747"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:49:2749"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:49:2749"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:49:2749"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:51:2751"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:51:2751"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:51:2751"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:53:2753"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:53:2753"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:53:2753"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:55:2755"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:55:2755"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:55:2755"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:57:2757"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:57:2757"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:57:2757"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:27:59:2759"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:27:59:2759"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:27:59:2759"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:01:281"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:01:281"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:01:281"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:03:283"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:03:283"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:03:283"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:05:285"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:05:285"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:05:285"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:07:287"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:07:287"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:07:287"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:09:289"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:09:289"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:09:289"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:11:2811"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:11:2811"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:11:2811"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:13:2813"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:13:2813"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:13:2813"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:15:2815"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:15:2815"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:15:2815"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:17:2817"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:17:2817"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:17:2817"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:19:2819"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:19:2819"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:19:2819"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:21:2821"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:21:2821"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:21:2821"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:23:2823"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:23:2823"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:23:2823"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:25:2825"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:25:2825"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:25:2825"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:27:2827"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:27:2827"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:27:2827"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:29:2829"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:29:2829"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:29:2829"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:31:2831"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:31:2831"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:31:2831"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:33:2833"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:33:2833"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:33:2833"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:35:2835"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:35:2835"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:35:2835"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:37:2837"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:37:2837"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:37:2837"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:39:2839"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:39:2839"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:39:2839"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:41:2841"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:41:2841"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:41:2841"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:43:2843"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:43:2843"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:43:2843"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:45:2845"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:45:2845"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:45:2845"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:47:2847"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:47:2847"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:47:2847"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:49:2849"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:49:2849"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:49:2849"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:51:2851"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:51:2851"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:51:2851"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:53:2853"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:53:2853"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:53:2853"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:55:2855"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:55:2855"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:55:2855"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:57:2857"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:57:2857"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:57:2857"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:28:59:2859"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:28:59:2859"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:28:59:2859"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:29:01:291"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:29:01:291"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:29:01:291"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:29:03:293"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:29:03:293"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:29:03:293"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:29:05:295"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:29:05:295"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:29:05:295"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:29:07:297"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:29:07:297"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:29:07:297"}
+{"error":"connect ECONNREFUSED 127.0.0.1:6379","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mRedis connection error\u001b[39m","timestamp":"2026-03-17 16:29:09:299"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mRedis connection closed\u001b[39m","timestamp":"2026-03-17 16:29:09:299"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mRedis reconnecting...\u001b[39m","timestamp":"2026-03-17 16:29:09:299"}
